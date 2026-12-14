@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>برنامج المهرجان الدولي للواحات بتوزر 2026</title>
+<meta name="claude:search" content="Programme of the 47th International Oases Festival of Tozeur, 22–26 December 2026. Opens on the festival poster with a language choice (Arabic, French, English), then shows each day's events with times, venues and artist photos in the chosen language, followed by partner logos, a Teskerti ticket button and a Facebook link. Like a festival lineup or event schedule page.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--bg:#f1e6d3;--card:#fffaf2;--ink:#3e1822;--mute:#6b4a3f;--acc:#b85a1f;--deep:#4a1f2b;--gold:#c9a46a;--line:#e0cbaa}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.65 Cairo,Tahoma,Arial,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+h1,h2,h3{line-height:1.2;margin:0;font-weight:800}
+img{display:block;max-width:100%;height:auto}
+.w{max-width:1080px;margin:0 auto;padding:0 16px}
+[hidden]{display:none!important}
+button,a{font-family:inherit}
+:focus-visible{outline:3px solid var(--acc);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+
+<style>
+#home{min-height:100vh;background:var(--bg)}
+#home .pst{width:100%;max-width:1280px;margin:0 auto}
+.vid{position:relative;background:#000;max-width:1280px;margin:0 auto}
+.vid video{display:block;width:100%;aspect-ratio:16/9;background:#000}
+#snd{position:absolute;top:12px;inset-inline-end:12px;display:flex;align-items:center;gap:6px;min-height:44px;padding:6px 14px;border-radius:999px;border:2px solid var(--gold);background:rgba(74,31,43,.85);color:#fff;font:700 15px Cairo,sans-serif;cursor:pointer}
+#snd svg{width:22px;height:22px;fill:#fff}#snd span{display:none}
+.pick{max-width:560px;margin:-6px auto 0;padding:24px 16px 40px;text-align:center}
+.pick p{margin:0 0 16px;font-weight:700;color:var(--deep);font-size:18px;line-height:1.5}
+.pick p span{display:block}
+.lang{display:grid;gap:12px}
+.lang button{min-height:62px;border:2px solid var(--deep);border-radius:16px;background:var(--card);color:var(--deep);font-size:23px;font-weight:800;cursor:pointer;display:flex;align-items:center;justify-content:center;gap:12px;transition:background .15s,color .15s}
+.lang button:hover{background:var(--deep);color:#fff}
+.lang button small{font-size:15px;font-weight:600;opacity:.75}
+</style>
+<section id="home">
+<div class="vid"><video id="vid" src="intro.mp4" poster="intro.jpg" autoplay muted loop playsinline preload="auto" controls></video><button type="button" id="snd" aria-label="تشغيل الصوت · Son · Sound"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 9v6h4l5 5V4L7 9H3zm13.5 3A4.5 4.5 0 0 0 14 8v8a4.5 4.5 0 0 0 2.5-4zM14 3.2v2.1a7 7 0 0 1 0 13.4v2.1a9 9 0 0 0 0-17.6z"/></svg><span>🔊</span></button></div>
+<img class="pst" src="poster.jpg" alt="المهرجان الدولي للواحات بتوزر، الدورة 47، من 22 إلى 26 ديسمبر 2026" width="1600" height="995">
+<div class="pick">
+<p><span>اختر لغة البرنامج</span><span dir="ltr">Choisissez la langue du programme</span><span dir="ltr">Choose the programme language</span></p>
+<div class="lang">
+<button type="button" data-l="ar" lang="ar">العربية</button>
+<button type="button" data-l="fr" lang="fr">Français</button>
+<button type="button" data-l="en" lang="en">English</button>
+</div>
+</div>
+</section>
+
+<style>
+#prog{padding-bottom:20px}
+.top{position:sticky;top:0;z-index:5;background:var(--deep);color:#f6ead8;box-shadow:0 2px 10px rgba(0,0,0,.15)}
+.top .w{display:flex;align-items:center;gap:10px;padding-block:8px;flex-wrap:wrap}
+.top .home{color:#f6ead8;text-decoration:none;font-weight:700;font-size:15px;min-height:40px;display:flex;align-items:center;flex:1}
+.ls{display:flex;gap:6px}
+.ls button{min-width:44px;min-height:40px;border-radius:10px;border:1px solid #8a5a5f;background:transparent;color:#f6ead8;font-weight:700;font-size:15px;cursor:pointer}
+.ls button[aria-pressed=true]{background:var(--gold);border-color:var(--gold);color:var(--deep)}
+.days{background:var(--bg);border-bottom:1px solid var(--line)}
+.days .w{display:flex;gap:8px;overflow-x:auto;padding-block:10px}
+.days a{flex:none;text-decoration:none;color:var(--deep);background:var(--card);border:1px solid var(--line);border-radius:999px;padding:7px 15px;font-weight:700;font-size:15px;min-height:42px;display:flex;align-items:center}
+.hero{text-align:center;padding:30px 16px 6px}
+.hero .s{color:var(--acc);font-weight:800;font-size:16px}
+.hero h1{font-size:clamp(28px,6vw,44px);color:var(--deep);margin:6px 0}
+.hero .d{font-size:clamp(19px,4vw,24px);font-weight:700}
+</style>
+<section id="prog" hidden>
+<div class="top"><div class="w">
+<a class="home" href="#" id="toHome"></a>
+<div class="ls" id="ls"><button type="button" data-l="ar" lang="ar">ع</button><button type="button" data-l="fr" lang="fr">FR</button><button type="button" data-l="en" lang="en">EN</button></div>
+</div></div>
+<div class="days"><div class="w" id="dnav"></div></div>
+<header class="hero"><div class="s" id="hS"></div><h1 id="hT"></h1><div class="d" id="hD"></div></header>
+
+<style>
+.day{margin-top:30px;scroll-margin-top:120px}
+.dh{background:var(--deep);color:#f6ead8;border-radius:20px;padding:18px 20px;display:flex;flex-wrap:wrap;align-items:center;gap:6px 18px}
+.dh .n{font-size:clamp(46px,10vw,64px);font-weight:800;line-height:1;color:var(--gold)}
+.dh h2{font-size:clamp(22px,5vw,30px)}
+.dh .tag{font-size:16px;color:#ecd2b0;font-weight:600}
+.ses{margin:26px 0 12px;display:flex;align-items:center;gap:12px;color:var(--acc);font-weight:800;font-size:21px}
+.ses::after{content:"";flex:1;height:2px;background:var(--gold);opacity:.6}
+.note{margin:-4px 0 14px;color:var(--mute);font-size:16px;font-weight:600}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+@media(max-width:760px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:480px){.grid{grid-template-columns:minmax(0,1fr)}}
+.ev{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:14px;text-align:center;display:flex;flex-direction:column;align-items:center}
+.arch{width:100%;max-width:300px;aspect-ratio:3/4;border-radius:999px 999px 14px 14px;overflow:hidden;border:3px solid var(--gold);background:var(--deep)}
+.arch img{width:100%;height:100%;object-fit:cover;transform:scale(1.07);transform-origin:center 40%}
+.tm{display:inline-block;background:var(--deep);color:#fff;border:2px solid var(--gold);border-radius:999px;padding:1px 16px;font-weight:800;font-size:19px;direction:ltr;margin:-18px 0 8px;position:relative}
+.ev.t .tm{margin:0 0 8px}
+.rl{color:var(--mute);font-weight:700;font-size:15px}
+.ev h3{font-size:24px;color:var(--deep);margin:2px 0}
+.sb{font-weight:700;color:var(--acc);font-size:17px}
+.vn{margin-top:8px;font-size:15.5px;line-height:1.5;color:var(--ink);display:flex;gap:6px;align-items:flex-start;justify-content:center}
+.vn svg{flex:none;width:16px;height:16px;margin-top:4px;fill:var(--acc)}
+.cty{display:inline-block;margin-top:6px;font-size:14px;font-weight:700;border:1px solid var(--line);border-radius:999px;padding:0 10px;color:var(--mute)}
+.ev.t{align-items:stretch;text-align:start}
+.ev.t .vn{justify-content:flex-start}
+.ev.t .tm{align-self:flex-start}
+.mh{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:4px}.mh .tm{margin:0}
+.kz{width:112px;height:auto;border-radius:12px;flex:none}
+.note{display:flex;align-items:center;gap:12px;flex-wrap:wrap}.note .kz{width:96px}
+.mgrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+@media(max-width:640px){.mgrid{grid-template-columns:minmax(0,1fr)}}
+.big{background:var(--deep);color:#f6ead8;border-radius:24px;padding:18px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:20px;align-items:center}
+@media(max-width:640px){.big{grid-template-columns:minmax(0,1fr);text-align:center}}
+.big .arch{max-width:420px;margin:auto;aspect-ratio:409/560}
+.big .tm{margin:0 0 10px;font-size:22px;background:var(--acc);border-color:var(--gold)}
+.big .rl{color:#e4c7a3}
+.big h3{color:#fff;font-size:clamp(28px,6vw,40px);margin:4px 0}
+.big .sb{color:var(--gold);font-size:20px}
+.big .vn{color:#f6ead8;justify-content:flex-start}
+@media(max-width:640px){.big .vn{justify-content:center}}
+.big .vn svg{fill:var(--gold)}
+.big .cty{color:#f6ead8;border-color:#8a5a5f}
+</style>
+<main class="w" id="days"></main>
+
+<style>
+.end{margin-top:40px;display:grid;gap:22px}
+.end h2{text-align:center;font-size:24px;color:var(--deep);margin-bottom:12px}
+.box{background:#fff;border:2px solid var(--gold);border-radius:24px;padding:24px 16px;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px 16px;align-items:center;justify-items:center}
+.box img{max-height:74px;width:auto;object-fit:contain}
+@media(max-width:560px){.box{gap:18px 10px;padding:18px 10px}.box img{max-height:46px}}
+.tk{background:var(--deep);color:#f6ead8;border-radius:24px;padding:28px 18px;text-align:center;display:grid;gap:14px;justify-items:center}
+.tk h2{color:#fff;margin:0;font-size:clamp(24px,5.5vw,34px)}
+.tk .lg{background:#fff;border-radius:16px;padding:12px 18px;max-width:420px;width:100%}
+.tk .lg img{margin:auto}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:56px;padding:10px 34px;border-radius:999px;background:var(--acc);color:#fff;font-weight:800;font-size:21px;text-decoration:none;border:2px solid var(--gold)}
+.fbw{text-align:center}
+.fb{display:inline-flex;align-items:center;gap:10px;min-height:54px;padding:10px 28px;border-radius:999px;background:#1877f2;color:#fff;font-weight:800;font-size:19px;text-decoration:none}
+.fb svg{width:24px;height:24px;fill:#fff}
+.fbw{display:flex;flex-wrap:wrap;gap:12px;justify-content:center}
+.ig{background:linear-gradient(45deg,#f09433,#dc2743 50%,#bc1888)}
+.off{display:grid;justify-items:center;gap:18px;padding:10px 0 20px}
+.off img{width:min(170px,45vw)}
+.off .tour{width:min(110px,30vw)}
+</style>
+<section class="w end" id="end">
+<div><h2 id="pT"></h2><div class="box" id="logos"></div></div>
+<div class="tk" id="tickets"><h2 id="tT"></h2><div class="lg"><img src="logo/teskerti.png" alt="Teskerti.tn"></div><a class="btn" id="tB" href="https://teskerti.tn/category/fiot"></a></div>
+<div class="fbw"><a class="fb" id="fbA" href="https://www.facebook.com/share/1EWngL8j99/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M24 12a12 12 0 1 0-13.9 11.9v-8.4h-3V12h3V9.4c0-3 1.8-4.7 4.5-4.7 1.3 0 2.7.2 2.7.2v3h-1.5c-1.5 0-2 .9-2 1.9V12h3.4l-.5 3.5h-2.9v8.4A12 12 0 0 0 24 12z"/></svg><span id="fbT"></span></a><a class="fb ig" href="https://www.instagram.com/fiotozeur47/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.2c3.2 0 3.6 0 4.8.1 1.2.1 1.8.2 2.2.4.6.2 1 .5 1.4.9.4.4.7.8.9 1.4.2.4.4 1 .4 2.2.1 1.3.1 1.6.1 4.8s0 3.6-.1 4.8c-.1 1.2-.2 1.8-.4 2.2-.2.6-.5 1-.9 1.4-.4.4-.8.7-1.4.9-.4.2-1 .4-2.2.4-1.3.1-1.6.1-4.8.1s-3.6 0-4.8-.1c-1.2-.1-1.8-.2-2.2-.4-.6-.2-1-.5-1.4-.9-.4-.4-.7-.8-.9-1.4-.2-.4-.4-1-.4-2.2C2.2 15.6 2.2 15.2 2.2 12s0-3.6.1-4.8c.1-1.2.2-1.8.4-2.2.2-.6.5-1 .9-1.4.4-.4.8-.7 1.4-.9.4-.2 1-.4 2.2-.4C8.4 2.2 8.8 2.2 12 2.2zm0 4.7a5.1 5.1 0 1 0 0 10.2 5.1 5.1 0 0 0 0-10.2zm0 8.4a3.3 3.3 0 1 1 0-6.6 3.3 3.3 0 0 1 0 6.6zm5.3-9.8a1.2 1.2 0 1 0 0 2.4 1.2 1.2 0 0 0 0-2.4z"/></svg><span id="igT"></span></a></div>
+<div class="off"><img src="logo/gov.png" alt="الجمهورية التونسية · وزارة الشؤون الثقافية · المندوبية الجهوية للشؤون الثقافية بتوزر" width="558" height="425"><img class="tour" src="logo/tourism.png" alt="بدعم وزارة السياحة" width="467" height="116"></div>
+</section>
+</section>
+
+<script>
+{
+const N=' ';
+const U={
+ar:{home:'المهرجان الدولي للواحات بتوزر',s:'الدورة 47',t:'برنامج المهرجان الدولي للواحات بتوزر',d:'من 22 إلى 26 ديسمبر 2026',m:'الفترة الصباحية',a:'الفترة المسائية',e:'السهرة الكبرى',eo:'السهرة الكبرى الافتتاحية',ec:'السهرة الكبرى الختامية',cont:'مواصلة نشاط قرية الألعاب الموجهة للطفل والعائلة',p:'شركاؤنا',tk:'تُباع التذاكر على موقع تسكرتي',tb:'ادخلوا هنا لشراء التذاكر',fb:'تابعونا على فيسبوك',ig:'تابعونا على إنستغرام',sup:'بدعم من وزارة السياحة',kids:'فضاء الأطفال',dec:'ديسمبر'},
+fr:{home:'Festival International des Oasis de Tozeur',s:'47ᵉ session',t:'Programme du Festival International des Oasis de Tozeur',d:'Du 22 au 26 décembre 2026',m:'Matinée',a:'Après-midi',e:'Grande soirée',eo:'Grande soirée d’ouverture',ec:'Grande soirée de clôture',cont:'Le Village des jeux pour enfants et familles se poursuit',p:'Nos partenaires',tk:'Billets disponibles sur Teskerti',tb:'Achetez vos billets ici',fb:'Suivez-nous sur Facebook',ig:'Suivez-nous sur Instagram',sup:'Avec le soutien du Ministère du Tourisme',kids:'Espace enfants',dec:'décembre'},
+en:{home:'International Oases Festival of Tozeur',s:'47th Edition',t:'International Oases Festival of Tozeur — Programme',d:'22–26 December 2026',m:'Morning',a:'Afternoon',e:'Grand Evening',eo:'Opening Grand Evening',ec:'Closing Grand Evening',cont:'The Games Village for Children & Families continues',p:'Our Partners',tk:'Tickets available on Teskerti',tb:'Buy your tickets here',fb:'Follow us on Facebook',ig:'Follow us on Instagram',sup:'With the support of the Ministry of Tourism',kids:'Kids Zone',dec:'December'}};
+const V={
+st:['الملعب البلدي محمد الطمباري بتوزر','Stade municipal Mohamed Tembari, Tozeur','Mohamed Tembari Municipal Stadium, Tozeur'],
+tz:['المنطقة السياحية بتوزر','Zone touristique, Tozeur','Tourist Zone, Tozeur'],
+tb:['ساحة الفنون بمنطقة التبابسة','Place des Arts, Tebabsa','Arts Square, Tebabsa'],
+hb:['شارع الحبيب بورقيبة','Avenue Habib Bourguiba','Habib Bourguiba Avenue'],
+ht:['بأحد نزل الجهة','Dans un hôtel de la région','At a hotel in the region'],
+vil:['ضريح أبو القاسم الشابي · دار الثقافة أبو القاسم الشابي · مقر جمعية المسرح الجريدي · ساحة المكتبة العمومية بتوزر','Mausolée Aboul Kacem Chebbi · Maison de la culture Aboul Kacem Chebbi · Siège de l’Association du théâtre jeridi · Place de la bibliothèque publique de Tozeur','Aboul Kacem Chebbi Mausoleum · Aboul Kacem Chebbi House of Culture · Jeridi Theatre Association · Tozeur Public Library Square']};
+const R={
+ar:['فنانة','Artiste','Artist'],a:['الفنان','Artiste','Artist'],af:['الفنانة','Artiste','Artist'],
+wed:['محافل الأفراح','Fêtes de mariage traditionnelles','Traditional Weddings'],
+band:['المجموعة الموسيقية','Groupe musical','Music Band'],
+show:['عرض','Spectacle','Show'],folk:['الفنان الشعبي','Artiste populaire','Folk Artist'],
+arab:['الفنان العربي','Artiste arabe','Arab Artist'],
+kids:['فضاء الأطفال','Espace enfants','Kids Zone'],
+sym:['الندوة العلمية','Colloque','Symposium'],
+open:['الافتتاح · الاستعراض','Ouverture · Défilé','Opening · Parade']};
+const C={tn:['تونس','Tunisie','Tunisia'],lb:['لبنان','Liban','Lebanon']};
+const VLG=['قرية الألعاب الموجهة للطفل والعائلة','Village des jeux pour enfants et familles','Games Village for Children & Families'];
+const village={t:'10:00',r:R.kids,h:VLG,v:'vil'};
+const W=(a,f,e)=>[a,f,e];
+const D=[
+{n:22,wd:['الثلاثاء','Mardi','Tuesday'],tag:['اليوم الأول · الافتتاح','Jour'+N+'1 · Ouverture','Day 1 · Opening'],
+ aft:[{t:'15:00',img:'d22a',r:R.open,h:W('«'+N+'الجريد والتراث'+N+'»','«'+N+'Jérid et patrimoine'+N+'»','“Jerid & Heritage”'),s:W('مجموعة جذب','Groupe Jadhb','Jadhb Group'),v:'tz'}],
+ ev:{k:'eo',img:'d22e',r:R.show,h:W('الفرقة الوطنية التونسية للفنون الشعبية','Troupe nationale des arts populaires','Tunisian National Folk Arts Troupe'),c:'tn'}},
+{n:23,wd:['الأربعاء','Mercredi','Wednesday'],tag:['اليوم الثاني','Jour'+N+'2','Day 2'],
+ mor:[{...village,h:W('افتتاح قرية الألعاب الموجهة للطفل والعائلة','Ouverture du Village des jeux pour enfants et familles','Opening of the Games Village for Children & Families')},
+  {t:'10:00',r:R.sym,h:W('«'+N+'توزر المدينة المبدعة'+N+'»','«'+N+'Tozeur, ville créative'+N+'»','“Tozeur, the Creative City”'),v:'ht'}],
+ aft:[{t:'15:00',img:'d23a1',r:R.wed,h:W('مدينة توزر','Tozeur','Tozeur'),v:'hb'},
+  {t:'16:00',img:'d23a2',r:R.af,h:W('سحر مزيد','Sahar Mzid','Sahar Mzid'),v:'tz'},
+  {t:'17:00',img:'d23a3',r:R.af,h:W('نهى رحيم','Noha Rahim','Noha Rahim'),v:'tb'}],
+ ev:{k:'e',img:'d23e',r:R.a,h:W('نضال اليحياوي','Nidhal Yahyaoui','Nidhal Yahyaoui'),s:W('عرض «'+N+'ڨربي'+N+'»','Spectacle «'+N+'Gourbi'+N+'»','“Gourbi” Show'),c:'tn'}},
+{n:24,wd:['الخميس','Jeudi','Thursday'],tag:['اليوم الثالث','Jour'+N+'3','Day 3'],
+ mor:[village],
+ aft:[{t:'15:00',img:'d24a1',r:R.wed,h:W('الكوفة الصغرى · نفطة','Kouifa Sghira · Nefta','Kouifa Sghira · Nefta'),v:'hb'},
+  {t:'16:00',img:'d24a2',r:R.band,h:W('Midnight Pin','Midnight Pin','Midnight Pin'),v:'tz'},
+  {t:'17:00',img:'d24a3',r:R.folk,h:W('خليفة الدريدي','Khlifa Dridi','Khlifa Dridi'),v:'tb'}],
+ ev:{k:'e',img:'d24e',r:R.show,h:W('عشّاق الدنيا','Ocheg Denya','Ocheg Denya'),s:W('عبد الحميد بوشناق','Abdelhamid Bouchnak','Abdelhamid Bouchnak'),c:'tn'}},
+{n:25,wd:['الجمعة','Vendredi','Friday'],tag:['اليوم الرابع','Jour'+N+'4','Day 4'],
+ mor:[village],
+ aft:[{t:'15:00',img:'d25a1',r:R.wed,h:W('مدينة حزوة ومدينة تمغزة','Hazoua et Tamerza','Hazoua & Tamerza'),v:'hb'},
+  {t:'16:00',img:'d25a2',r:R.show,h:W('«'+N+'سينوج'+N+'»','«'+N+'Sinouj'+N+'»','“Sinouj”'),s:W('للفنان Benjemy','par Benjemy','by Benjemy'),v:'tz'},
+  {t:'17:00',img:'d25a3',r:R.af,h:W('عفاف سالم','Afef Salem','Afef Salem'),v:'tb'}],
+ ev:{k:'e',img:'d25e',r:R.arab,h:W('رامي عيّاش','Ramy Ayach','Ramy Ayach'),c:'lb'}},
+{n:26,wd:['السبت','Samedi','Saturday'],tag:['اليوم الخامس · الختام','Jour'+N+'5 · Clôture','Day 5 · Closing'],
+ mor:[village],
+ aft:[{t:'15:00',img:'d26a1',r:R.wed,h:W('مدينة دقاش ومدينة حامة الجريد','Degache et El Hamma du Jérid','Degache & El Hamma du Jerid'),v:'hb'},
+  {t:'16:00',img:'d26a2',r:R.a,h:W('عماد جمعة','Imed Jemaa','Imed Jemaa'),s:W('عرض «'+N+'عربون'+N+'»','Spectacle «'+N+'Arboun'+N+'»','“Arboun” Show'),v:'tz'},
+  {t:'17:00',img:'d26a3',r:R.a,h:W('سيف الدين معيوف','Seifeddine Mayouf','Seifeddine Mayouf'),v:'tb'}],
+ ev:{k:'ec',img:'d26e',r:R.band,h:W('Gultrah Sound System','Gultrah Sound System','Gultrah Sound System'),s:W('حليم يوسفي','Halim Yousfi','Halim Yousfi'),c:'tn'}}];
+const LI={ar:0,fr:1,en:2};
+const pin='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a7 7 0 0 0-7 7c0 5 7 13 7 13s7-8 7-13a7 7 0 0 0-7-7zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z"/></svg>';
+const $=id=>document.getElementById(id);
+const venue=(v,i)=>`<div class="vn">${pin}<span>${V[v][i]}</span></div>`;
+const evAft=(x,i)=>`<article class="ev">${x.img?`<div class="arch"><img src="ph/${x.img}.jpg" alt="${x.h[i]}" loading="lazy"></div>`:''}<span class="tm">${x.t}</span><div class="rl">${x.r[i]}</div><h3>${x.h[i]}</h3>${x.s?`<div class="sb">${x.s[i]}</div>`:''}${venue(x.v,i)}</article>`;
+const KZ='<img class="kz" src="logo/kids.png" alt="Kids Zone" width="112" height="56">';
+const evMor=(x,i)=>`<article class="ev t"><div class="mh"><span class="tm">${x.t}</span>${x.r===R.kids?KZ:''}</div><div class="rl">${x.r[i]}</div><h3>${x.h[i]}</h3>${venue(x.v,i)}</article>`;
+const evBig=(x,i)=>`<article class="big"><div class="arch"><img src="ph/${x.img}.jpg" alt="${x.h[i]}" loading="lazy"></div><div><span class="tm">20:00</span><div class="rl">${x.r[i]}</div><h3>${x.h[i]}</h3>${x.s?`<div class="sb">${x.s[i]}</div>`:''}${venue('st',i)}<span class="cty">${C[x.c][i]}</span></div></article>`;
+function render(l){
+ const i=LI[l],u=U[l],h=document.documentElement;
+ h.lang=l;h.dir=l==='ar'?'rtl':'ltr';
+ document.title=u.t+' 2026';
+ $('toHome').textContent=u.home;$('hS').textContent=u.s;$('hT').textContent=u.t;$('hD').textContent=u.d;
+ $('pT').textContent=u.p;$('tT').textContent=u.tk;$('tB').textContent=u.tb;$('fbT').textContent=u.fb;$('igT').textContent=u.ig;
+ for(const b of $('ls').children)b.setAttribute('aria-pressed',b.dataset.l===l);
+ $('dnav').innerHTML=D.map(d=>`<a href="#${l}-${d.n}">${d.wd[i]} ${d.n}</a>`).join('');
+ $('days').innerHTML=D.map(d=>{
+  const date=l==='en'?`${d.wd[i]}, ${d.n} ${u.dec} 2026`:`${d.wd[i]} ${d.n} ${u.dec} 2026`;
+  return `<section class="day" id="${l}-${d.n}"><div class="dh"><span class="n">${d.n}</span><div><h2>${date}</h2><div class="tag">${d.tag[i]}</div></div></div>`+
+  (d.mor?`<div class="ses">${u.m}</div><div class="mgrid">${d.mor.map(x=>evMor(x,i)).join('')}</div>`:'')+
+  `<div class="ses">${u.a}</div>`+(d.mor?`<p class="note">${KZ}<span>${u.cont}</span></p>`:'')+`<div class="grid">${d.aft.map(x=>evAft(x,i)).join('')}</div>`+
+  `<div class="ses">${u[d.ev.k]}</div>${evBig(d.ev,i)}</section>`}).join('');
+}
+$('logos').innerHTML=Array.from({length:11},(_,k)=>`<img src="logo/l${String(k+1).padStart(2,'0')}.png" alt="" loading="lazy">`).join('');
+function route(){
+ const m=location.hash.match(/^#(ar|fr|en)(?:-(\d+))?$/);
+ if(!m){$('prog').hidden=true;$('home').hidden=false;document.documentElement.lang='ar';document.documentElement.dir='rtl';window.scrollTo(0,0);return}
+ if(document.documentElement.dataset.cur!==m[1]||$('prog').hidden){render(m[1]);document.documentElement.dataset.cur=m[1]}
+ $('home').hidden=true;$('prog').hidden=false;
+ if(m[2]){const el=$(m[1]+'-'+m[2]);if(el)el.scrollIntoView()}else window.scrollTo(0,0);
+}
+for(const b of document.querySelectorAll('[data-l]'))b.addEventListener('click',()=>{const cur=location.hash.match(/-(\d+)$/);location.hash=b.dataset.l+(cur&&!$('prog').hidden?'-'+cur[1]:'')});
+$('toHome').addEventListener('click',e=>{e.preventDefault();location.hash='home'});
+window.addEventListener('hashchange',route);
+route();
+const v=$('vid'),sb=$('snd');
+sb.addEventListener('click',()=>{v.muted=false;v.currentTime=0;v.play().catch(()=>{});sb.hidden=true});
+v.addEventListener('volumechange',()=>{sb.hidden=!v.muted});
+window.addEventListener('hashchange',()=>{if(!$('home').hidden){v.play().catch(()=>{})}else v.pause()});
+}
+</script>
+</body>
+</html>
